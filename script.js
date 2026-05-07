@@ -5,7 +5,7 @@ const ideaInput = document.querySelector("#idea");
 const refsInput = document.querySelector("#refs");
 const formNote = document.querySelector("#formNote");
 const saveDraftButton = document.querySelector("#saveDraft");
-const parentEmail = "parent@example.com";
+const parentEmail = "info@whartonranch.com";
 const previewMaxDimension = 900;
 
 function renderProtectedArtwork(container) {
